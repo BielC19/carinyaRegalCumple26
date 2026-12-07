@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { supabase } from "@/src/lib/supabase";
+import { supabase } from "@/src/lib/supabaseClient";
 
 const VAPID_PUBLIC_KEY =
   "BC8DHzwtc_W-1QSsA615mgHKKFBM5MO1nwhyUngyLmBw1nLURUWbRzIyEas96W0mxDUqFUUbw6avcsvynPaL7_Y";
