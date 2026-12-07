@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/src/components/Providers";
+import { NotificationPrompt } from "@/src/components/NotificationPrompt";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,7 +16,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Calendari d'Advent Carinya 💛",
-  description: "Regal d'aniversari: 26 dies, 26 jocs, 26 sorpreses",
+  description: "Regal d'aniversari: 36 dies, 36 jocs, 36 sorpreses",
+  manifest: "./manifest.json",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -29,7 +31,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         suppressHydrationWarning
         className="min-h-full flex flex-col bg-black text-zinc-100"
       >
-        <Providers>{children}</Providers>
+        <Providers>
+          {children}
+          <NotificationPrompt />
+        </Providers>
       </body>
     </html>
   );

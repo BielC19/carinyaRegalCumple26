@@ -99,17 +99,13 @@ export function AdventProgressProvider({ children }: { children: ReactNode }) {
     [unlockedDays]
   );
 
-  // Disponible si:
-  // 1) data actual >= 30oct + (day-1)  (cada dia se n'obre un de nou)
-  // 2) seqüencial: dia 1 sempre que arribi la data; dia N>1 només si N-1 completat
+  // Disponible seqüencialment:
+  // dia 1 sempre disponible; dia N>1 només si N-1 està completat.
   // En mode demo (?demo=1): tot obert sense restriccions.
   const isDayAvailable = useCallback(
-    (day: number, now: Date = new Date()) => {
-      if (day < 1 || day > 26) return false;
+    (day: number, _now: Date = new Date()) => {
+      if (day < 1 || day > 36) return false;
       if (isDemo) return true;
-      const today = startOfDay(now);
-      const unlockDate = startOfDay(getUnlockDateForDay(day));
-      if (today < unlockDate) return false;
       if (day === 1) return true;
       return unlockedDays.includes(day - 1);
     },

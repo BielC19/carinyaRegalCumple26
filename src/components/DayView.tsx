@@ -24,10 +24,10 @@ export function DayView({ day }: { day: number }) {
     setUnlockLabel(getUnlockDateForDay(day).toLocaleDateString("ca-ES"));
   }, [day]);
 
-  if (!content || day < 1 || day > 26) {
+  if (!content || day < 1 || day > 36) {
     return (
       <div className="text-center font-mono text-pink-500 mt-10">
-        Dia inexistent (1-26).
+        Dia inexistent (1-36).
         <br />
         <Link href="/" className="underline text-cyan-300">
           Tornar

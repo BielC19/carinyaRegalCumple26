@@ -235,6 +235,70 @@ export const adventDays: DayContent[] = [
     letterSnippet: "Carta del dia 24: escriu aquí el tros de carta.",
     // downloadUrl: "/regals/dia24.pdf", // 👈 descomenta només si hi ha regal
   },
+  {
+    day: 27,
+    wordleSolution: "SOMRIURE",
+    puzzleClue: "Pista: El que em surt cada cop que penso en tu.",
+    phrase: "El teu somriure és el meu lloc preferit del món, m'ilumina cada dia que estas al meu costat.",
+    letterSnippet: "Carta del dia 27: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia27.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 28,
+    wordleSolution: "ABRAÇADA",
+    puzzleClue: "Pista: El millor remei quan tinc un mal dia.",
+    phrase: "Les teves abraçades em solucionen absolutament tots els problemes. Quan m'abraces sento que no em falta res.",
+    letterSnippet: "Carta del dia 28: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia28.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 29,
+    wordleSolution: "COMPLICAT",
+    puzzleClue: "Pista: Algo que no ens agrada pero sempre ho acabem fent pero molt que sigui   .",
+    phrase: "M'encanta perque per molt complicat que sigui o que ens ho fem sempre per molt complicat que sigui ens en sortim i ens en ensortirem amor.",
+    letterSnippet: "Carta del dia 29: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia29.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 30,
+    wordleSolution: "CALMA",
+    puzzleClue: "Pista: El que sento quan estic amb tu",
+    phrase: "Ets la cosa i persona que sempre em calma passis el que apassi. Estar amb tu vol dir sermpre ser feliç.",
+    letterSnippet: "Carta del dia 31: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia31.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 31,
+    wordleSolution: "PETONS",
+    puzzleClue: "Pista: m'encanten.",
+    phrase: "Els teus patons som petits i calentens i monisimssss",
+    letterSnippet: "Carta del dia 32: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia32.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 32,
+    wordleSolution: "MAGIA",
+    puzzleClue: "Pista: no som ... pero saps fer molta ... ",
+    phrase: "Ets magica perque em tens enamorat i imnotizat mes del que es podiaa (o aixo creia",
+    letterSnippet: "Carta del dia 33: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia33.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 33,
+    wordleSolution: "FUTUR",
+    puzzleClue: "Pista: no en cal perque es infinit",
+    phrase: "Em posa molt feliç penar que cada dia de la meva vida i del meu futur seguire amb la aloteta mes redeguapa del moonn",
+    letterSnippet: "Carta del dia 34: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia34.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 34,
+    wordleSolution: "ESTIMAR",
+    puzzleClue: "Pista: es un verb",
+    phrase: "Estimarte es la cosa mes facil i bonica del mon mundial. Gracies per ser tu i sempre tu.",
+    letterSnippet: "Carta del dia 36: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia36.pdf", // 👈 descomenta només si hi ha regal
+  },
 ];
 
 export function getDayContent(day: number): DayContent | undefined {
