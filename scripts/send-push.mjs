@@ -1,7 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
-import webpush from "web-push";
+import { createRequire } from "node:module";
 import { createClient } from "@supabase/supabase-js";
+
+const require = createRequire(import.meta.url);
+const webpush = require("web-push");
 
 // Carrega .env.local si existeix
 const envPath = path.resolve(process.cwd(), ".env.local");
