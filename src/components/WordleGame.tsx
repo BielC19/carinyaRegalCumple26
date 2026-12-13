@@ -211,12 +211,6 @@ export function WordleGame({
           ✓ CORRECTE! Dia desbloquejat
         </p>
       )}
-      {status === "lost" && (
-        <p className="text-center text-pink-500 font-mono text-sm mt-3">
-          Solució: <span className="font-bold">{solution}</span> — torna-ho a
-          provar (recarrega)
-        </p>
-      )}
 
       {/* Teclat en pantalla com l'original */}
       <div className="mt-4 space-y-1.5 select-none">
