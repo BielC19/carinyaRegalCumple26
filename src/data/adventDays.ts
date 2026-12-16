@@ -299,6 +299,78 @@ export const adventDays: DayContent[] = [
     letterSnippet: "Carta del dia 36: escriu aquí el tros de carta.",
     // downloadUrl: "/regals/dia36.pdf", // 👈 descomenta només si hi ha regal
   },
+  {
+    day: 35,
+    wordleSolution: "CARINYA",
+    puzzleClue: "Pista: el teu nom per mi",
+    phrase: "Ets la meva carinya la millor del mon mundial i quan pesno en tu ja em poso feliç de saver que ets tu amor",
+    letterSnippet: "Carta del dia 35: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia35.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 36,
+    wordleSolution: "REDEGUAPA",
+    puzzleClue: "Pista: no nomes ets ****(era massa facil sino), ets ...",
+    phrase: "Sempre que et miro flipo de lo redeguapa i redebona que estas, sigui quan sigui amormeu",
+    letterSnippet: "Carta del dia 36: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia36.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 37,
+    wordleSolution: "MIMITOS",
+    puzzleClue: "Pista: el que et vull fer tota la vida",
+    phrase: "Sempre tinc ganes de ferte mimitos i m'encanta quan et començoa. rescar l'esquena i t'encanta. m'encantes",
+    letterSnippet: "Carta del dia 37: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia37.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 38,
+    wordleSolution: "CULLUNERA",
+    puzzleClue: "Pista: perque es ********* i donts ers c        juju",
+    phrase: "Es cullunuda i cullonera perque ets la millor en tot i boisima amb el que fas guapa, estic molt orgullos de tu",
+    letterSnippet: "Carta del dia 38: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia38.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 39,
+    wordleSolution: "CASA",
+    puzzleClue: "Pista: no es un ****, es el que ets tu per mi",
+    phrase: "Amb tu a sempre i a tot arrreu quan ens abracem em sento com a casa perque ets casa i el meu lloc segur",
+    letterSnippet: "Carta del dia 39: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia39.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 40,
+    wordleSolution: "RIURE",
+    puzzleClue: "Pista: el que ens passa minim minim miniiimm un cop al dia",
+    phrase: "No hi ha ningu que em sembli mes graciosa que tuu, mercii per ferme tant feliço",
+    letterSnippet: "Carta del dia 40: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia40.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 44,
+    wordleSolution: "FIGURA",
+    puzzleClue: "Pista: ets la ... que m'agrada mes del mon",
+    phrase: "Ets una figura total, divertida, atenta i la millor companya que podria demanar mai. T'estim infinittt",
+    letterSnippet: "Carta del dia 44: esriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia44.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 42,
+    wordleSolution: "LLESTISIMA",
+    puzzleClue: "Pista: el teu caparrot quan es posa a pensar",
+    phrase: "A part de guapissima ets llestisima i sempre trobes solucio per tot. T'admiro moltissim carinya",
+    letterSnippet: "Carta del dia 42: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia42.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 43,
+    wordleSolution: "PERSEMPRE",
+    puzzleClue: "Pista: fins quan vull estar amb tu (tot junt)",
+    phrase: "Persempre es poc amb tu al costat. Cada dia tinc mes clar que ets la persona de la meva vida 💛",
+    letterSnippet: "Carta del dia 43: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia43.pdf", // 👈 descomenta només si hi ha regal
+  },
 ];
 
 export function getDayContent(day: number): DayContent | undefined {

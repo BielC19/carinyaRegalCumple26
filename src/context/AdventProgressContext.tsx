@@ -104,7 +104,7 @@ export function AdventProgressProvider({ children }: { children: ReactNode }) {
   // En mode demo (?demo=1): tot obert sense restriccions.
   const isDayAvailable = useCallback(
     (day: number, _now: Date = new Date()) => {
-      if (day < 1 || day > 36) return false;
+      if (day < 1 || day > 46) return false;
       if (isDemo) return true;
       if (day === 1) return true;
       return unlockedDays.includes(day - 1);
