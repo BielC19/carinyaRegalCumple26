@@ -348,7 +348,7 @@ export const adventDays: DayContent[] = [
     // downloadUrl: "/regals/dia40.pdf", // 👈 descomenta només si hi ha regal
   },
   {
-    day: 44,
+    day: 41,
     wordleSolution: "FIGURA",
     puzzleClue: "Pista: ets la ... que m'agrada mes del mon",
     phrase: "Ets una figura total, divertida, atenta i la millor companya que podria demanar mai. T'estim infinittt",
@@ -366,7 +366,7 @@ export const adventDays: DayContent[] = [
   {
     day: 43,
     wordleSolution: "PERSEMPRE",
-    puzzleClue: "Pista: fins quan vull estar amb tu (tot junt)",
+    puzzleClue: "Pista: fins quan vull estar amb tu",
     phrase: "Persempre es poc amb tu al costat. Cada dia tinc mes clar que ets la persona de la meva vida 💛",
     letterSnippet: "Carta del dia 43: escriu aquí el tros de carta.",
     // downloadUrl: "/regals/dia43.pdf", // 👈 descomenta només si hi ha regal
