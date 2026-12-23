@@ -173,7 +173,7 @@ export const adventDays: DayContent[] = [
   },
   {
     day: 19,
-    wordleSolution: "SOMRIURE",
+    wordleSolution: "CARA",
     puzzleClue: "Pista: el que m'agrada mes de la teva c...",
     phrase: "El teu somriure fa que cada cop que et miro em posis tonto de lo guapa, mona i preciosa que ets.",
     letterSnippet: "Carta del dia 19: escriu aquí el tros de carta.",
@@ -370,6 +370,46 @@ export const adventDays: DayContent[] = [
     phrase: "Persempre es poc amb tu al costat. Cada dia tinc mes clar que ets la persona de la meva vida 💛",
     letterSnippet: "Carta del dia 43: escriu aquí el tros de carta.",
     // downloadUrl: "/regals/dia43.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 44,
+    wordleSolution: "ALEGRIA",
+    puzzleClue: "Pista: el que sento cada dia que estic amb tuu",
+    phrase: "Ets la persona que em dona mes alegria i el motiu pel que sempre tinc un somrriure, gracies per ferme sentir tan be carinya 💛",
+    letterSnippet: "Carta del dia 44: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia44.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 45,
+    wordleSolution: "DIVERTIDA",
+    puzzleClue: "Pista: amb tu mai no hi ha cap moment avorrit juju perque etsss ....",
+    phrase: "Ets la persona mes divertida que conec i amb tu cada dia es el millor, m'encanta riure amb tu fins amoorrr",
+    letterSnippet: "Carta del dia 45: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia45.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 46,
+    wordleSolution: "VALENTA",
+    puzzleClue: "Pista: ho ets quan les coses son dificils i tot aixi segueixes endevant com sempre fas amb toot",
+    phrase: "Ets la mes valenta del mon, sempre tires endavant passi el que passi i m'inspires un munt, estic molt orgullos de tu guapaaa",
+    letterSnippet: "Carta del dia 46: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia46.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 47,
+    wordleSolution: "SINCERA",
+    puzzleClue: "Pista: m'encantes perque sempre dius el q has de dir jujujuju",
+    phrase: "M'encanta que siguis tan sincera, perque sempre em dius la veritat tot, ets la persona mes millor del mon muldial ",
+    letterSnippet: "Carta del dia 47: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia47.pdf", // 👈 descomenta només si hi ha regal
+  },
+  {
+    day: 48,
+    wordleSolution: "AUTENTICA",
+    puzzleClue: "Pista: ers de veritat JAJAJAJAJ",
+    phrase: "Ets autentica perque no conecenca ningu que sigui com tu, tan guai i tant tot i m'en alegro de que no hagi de trobar mai mes a ningu com tuu guapaa perque et trindre a tu per sempreee. T'estimmm 💛",
+    letterSnippet: "Carta del dia 48: escriu aquí el tros de carta.",
+    // downloadUrl: "/regals/dia48.pdf", // 👈 descomenta només si hi ha regal
   },
 ];
 
